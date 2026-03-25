@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+transformers
+torch
+requests
+pydantic
+sentencepiece
+python-multipart
+pymupdf
